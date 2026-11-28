@@ -1,33 +1,33 @@
 {
-  "aggiornato_il": "2026-10-28",
+  "aggiornato_il": "2026-11-28",
   "_avvertenza": "Generato da genera_dati_sito.py. Non modificare a mano: al prossimo giro le modifiche vengono sovrascritte.",
   "_regola": "solo dati misurati via API. Nessuna stima, nessun valore deduplicato.",
-  "community": 345471,
-  "community_label": "345K",
+  "community": 358752,
+  "community_label": "359K",
   "canali": {
-    "tiktok": 131079,
-    "instagram": 86592,
-    "youtube": 83200,
-    "facebook": 44600
+    "tiktok": 134814,
+    "instagram": 87694,
+    "youtube": 89800,
+    "facebook": 46444
   },
-  "tiktok_aggiornato_il": "2026-10-28",
-  "visualizzazioni_mese": 19934457,
-  "visualizzazioni_mese_label": "19,9M",
-  "persone_raggiunte_mese": 4965547,
-  "persone_raggiunte_mese_label": "4,9M",
-  "persone_raggiunte_mese_prosa": "4,9 milioni",
-  "community_prosa": "345mila",
-  "mesi_contenuti": 16,
-  "mesi_contenuti_label": "16 mesi",
-  "ore_visione_mese": 37600,
-  "visualizzazioni_totali": 448096543,
-  "visualizzazioni_totali_label": "440M",
-  "periodo_riferimento": "ottobre 2026",
-  "_nota_periodo": "ultimo mese misurato (ottobre 2026), non la media. Aggiornati a ogni ciclo: le reach di TikTok vanno lette da TikTok Studio, nessuna API le espone.",
+  "tiktok_aggiornato_il": "2026-11-28",
+  "visualizzazioni_mese": 24275329,
+  "visualizzazioni_mese_label": "24,2M",
+  "persone_raggiunte_mese": 5895153,
+  "persone_raggiunte_mese_label": "5,8M",
+  "persone_raggiunte_mese_prosa": "5,8 milioni",
+  "community_prosa": "358mila",
+  "mesi_contenuti": 17,
+  "mesi_contenuti_label": "17 mesi",
+  "ore_visione_mese": 69800,
+  "visualizzazioni_totali": 472574365,
+  "visualizzazioni_totali_label": "470M",
+  "periodo_riferimento": "novembre 2026",
+  "_nota_periodo": "ultimo mese misurato (novembre 2026), non la media. Aggiornati a ogni ciclo: le reach di TikTok vanno lette da TikTok Studio, nessuna API le espone.",
   "tabelle": {
     "periodo": {
       "titolo": "Ultimo mese rilevato",
-      "sottotitolo": "28 settembre 2026 → 28 ottobre 2026",
+      "sottotitolo": "28 ottobre 2026 → 28 novembre 2026",
       "colonne": [
         "TikTok",
         "YouTube",
@@ -39,19 +39,19 @@
           "voce": "Fanbase",
           "valori": [
             {
-              "v": "131K",
+              "v": "135K",
               "parziale": false
             },
             {
-              "v": "83,2K",
+              "v": "89,8K",
               "parziale": false
             },
             {
-              "v": "86,6K",
+              "v": "87,7K",
               "parziale": false
             },
             {
-              "v": "44,6K",
+              "v": "46,4K",
               "parziale": false
             }
           ]
@@ -60,19 +60,19 @@
           "voce": "Visualizzazioni",
           "valori": [
             {
-              "v": "4,3M",
+              "v": "5M",
               "parziale": false
             },
             {
-              "v": "8,14M",
+              "v": "13,2M",
               "parziale": false
             },
             {
-              "v": "4,39M",
+              "v": "2,88M",
               "parziale": false
             },
             {
-              "v": "3,1M",
+              "v": "3,23M",
               "parziale": false
             }
           ]
@@ -81,19 +81,19 @@
           "voce": "Persone raggiunte",
           "valori": [
             {
-              "v": "1,5M",
+              "v": "1,8M",
               "parziale": false
             },
             {
-              "v": "1,3M",
+              "v": "2,4M",
               "parziale": false
             },
             {
-              "v": "1,26M",
+              "v": "743K",
               "parziale": false
             },
             {
-              "v": "905K",
+              "v": "952K",
               "parziale": false
             }
           ]
@@ -102,19 +102,19 @@
           "voce": "Mi piace",
           "valori": [
             {
-              "v": "188K",
+              "v": "219K",
               "parziale": false
             },
             {
-              "v": "67,6K",
+              "v": "136K",
               "parziale": false
             },
             {
-              "v": "115K",
+              "v": "84,1K",
               "parziale": false
             },
             {
-              "v": "37,8K",
+              "v": "40,3K",
               "parziale": false
             }
           ]
@@ -123,11 +123,11 @@
           "voce": "Commenti",
           "valori": [
             {
-              "v": "1,7K",
+              "v": "2,6K",
               "parziale": false
             },
             {
-              "v": "760",
+              "v": "1,2K",
               "parziale": false
             },
             {
@@ -135,7 +135,7 @@
               "parziale": false
             },
             {
-              "v": "1K",
+              "v": "1,2K",
               "parziale": false
             }
           ]
@@ -144,7 +144,7 @@
           "voce": "Condivisioni",
           "valori": [
             {
-              "v": "6,9K",
+              "v": "11,1K",
               "parziale": false
             },
             {
@@ -152,11 +152,11 @@
               "parziale": false
             },
             {
-              "v": "7,9K",
+              "v": "5,6K",
               "parziale": false
             },
             {
-              "v": "1,9K",
+              "v": "1,8K",
               "parziale": false
             }
           ]
@@ -177,19 +177,19 @@
           "voce": "Visualizzazioni",
           "valori": [
             {
-              "v": "182,6M",
+              "v": "195,9M",
               "parziale": false
             },
             {
-              "v": "101,6M",
+              "v": "104,6M",
               "parziale": false
             },
             {
-              "v": "100,9M",
+              "v": "105,9M",
               "parziale": false
             },
             {
-              "v": "62,9M",
+              "v": "66,2M",
               "parziale": false
             }
           ]
@@ -198,19 +198,19 @@
           "voce": "Mi piace",
           "valori": [
             {
-              "v": "1,69M",
+              "v": "1,82M",
               "parziale": false
             },
             {
-              "v": "2,43M",
+              "v": "2,51M",
               "parziale": false
             },
             {
-              "v": "4,14M",
+              "v": "4,36M",
               "parziale": false
             },
             {
-              "v": "634K",
+              "v": "674K",
               "parziale": false
             }
           ]
@@ -219,19 +219,19 @@
           "voce": "Commenti",
           "valori": [
             {
-              "v": "13,9K",
+              "v": "15,1K",
               "parziale": false
             },
             {
-              "v": "31,3K",
+              "v": "32,8K",
               "parziale": false
             },
             {
-              "v": "38,1K",
+              "v": "40,7K",
               "parziale": false
             },
             {
-              "v": "20,1K",
+              "v": "21,3K",
               "parziale": false
             }
           ]
@@ -244,15 +244,15 @@
               "parziale": false
             },
             {
-              "v": "304K",
+              "v": "310K",
               "parziale": false
             },
             {
-              "v": "297K",
+              "v": "308K",
               "parziale": false
             },
             {
-              "v": "42,2K",
+              "v": "44K",
               "parziale": false
             }
           ]
@@ -261,19 +261,19 @@
           "voce": "Contenuti",
           "valori": [
             {
-              "v": "146",
+              "v": "155",
               "parziale": false
             },
             {
-              "v": "146",
+              "v": "155",
               "parziale": false
             },
             {
-              "v": "146",
+              "v": "155",
               "parziale": false
             },
             {
-              "v": "141",
+              "v": "150",
               "parziale": false
             }
           ]
